@@ -1,0 +1,9 @@
+.form-page {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.form-page h1 {
+  margin-bottom: 20px;
+}

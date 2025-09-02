@@ -1,0 +1,20 @@
+.address-list {
+  margin-top: 20px;
+}
+
+.address-list h3 {
+  color: #333;
+}
+
+.address-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.address-list li {
+  padding: 8px;
+  margin-bottom: 5px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}

@@ -1,0 +1,25 @@
+.customer-list {
+  padding: 20px;
+}
+
+.customer-list h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.customer-table th,
+.customer-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.customer-table th {
+  background: #f4f4f4;
+  text-align: left;
+}

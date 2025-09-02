@@ -1,0 +1,33 @@
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.address-form h2 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.address-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.address-form button {
+  padding: 10px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.address-form button:hover {
+  background: #1976d2;
+}

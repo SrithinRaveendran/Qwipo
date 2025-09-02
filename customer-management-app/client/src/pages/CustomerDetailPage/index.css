@@ -1,0 +1,24 @@
+.detail-container {
+  max-width: 700px;
+  margin: auto;
+  /* padding: 20px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  p{
+    margin: 0px;
+  }
+  
+}
+
+
+
+.btn-edit {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
